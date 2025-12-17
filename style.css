@@ -1,0 +1,311 @@
+html{
+    box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before{
+    box-sizing: inherit;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+font-family: "Montserrat";
+font-size: 16px;
+line-height: 1.5;
+font-weight: 400;
+color: #344054;
+overflow-x: hidden;
+}
+
+a{
+    color: #000000;
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('./fonts/Montserrat-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('./fonts/Montserrat-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('./fonts/Montserrat-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Unbounded';
+    src: url('./fonts/Unbounded-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Unbounded';
+    src: url('./fonts/Unbounded-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+.menu{
+    display: flex;
+    max-height: 24px;
+    justify-content: center;
+    margin-right: 60px;
+    margin-top: 20px;
+}
+
+.icon__google{
+padding: 0 0 0 40px;
+}
+
+.menu__list{
+    display: flex;
+    gap: 34px;
+}
+
+.menu__link-left{
+   flex: 1;
+   margin-left: 20px;
+}
+
+.product__container{
+background-color: #F5F3EF;
+margin: 0 4.2% 04.2%;
+border-radius: 50px;
+}
+
+h1{
+    text-align: center;
+    font-family: Unbounded;
+    font-weight: 700;
+    font-size: 150px;
+    color: #9E77ED;
+}
+
+.product__container-title{
+    text-align: center;
+    font-family: Unbounded;
+    font-weight: 700;
+    font-size: 150px;
+}
+
+.product__container-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        padding-bottom: 39px;
+}
+
+.product__feature{
+    border-radius: 50px;
+    border: solid 1px #9E77ED;
+    justify-items: center;
+    align-items: center;
+    max-height: 68px;
+    height: 100%;
+    margin-bottom: 10px;
+    display: flex;
+    padding: 20px;
+}
+
+.product__image{
+    padding:0 29px 0 29px;
+}
+
+.product__text{
+margin: 0 16px ;
+
+}
+
+.product__subtitle{
+margin-bottom: 22px;
+}
+
+.product__price{
+margin-bottom: 22px;
+font-family: Unbounded;
+font-weight: 700;
+font-size: 24px;
+}
+
+.product__btn{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 16px;
+background-color: #9E77ED;
+color: #FFFFFF;
+border-radius: 100px;
+padding: 16px 83px ;
+border: solid 1px #9E77ED;
+}
+
+.container__functions__intro-text{
+    font-family: Unbounded;
+    font-weight: 600;
+    font-size: 48px;
+    color: #344054;
+    text-align: center;
+}
+
+.intro{
+    color: #9E77ED;
+}
+
+.container__functions__intro-text-bottom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+    font-size: 12px;
+}
+
+hr{
+
+    height: 7px;
+    width: 31px;
+    background-color: #9E77ED;
+}
+
+.container__functions-main{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+.container__functions-advantages{
+    padding: 33px;
+}
+
+.battery {
+  position: relative;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.battery__band {
+  position: absolute;
+  width: 100%;
+  height: 99px;
+  background: #f3edff;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.battery__content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  color: #2d334a;
+}
+
+.battery__top {
+  display: block;
+  font-family: Unbounded;
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.battery__value {
+  display: block;
+  font-size: 96px;
+  font-family: Unbounded;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.battery__bottom {
+  display: block;
+  font-family: Unbounded;
+  font-weight: 600;
+  font-size: 24px;
+  margin-top: 8px;
+}
+
+.battery__image {
+  position: absolute;
+  z-index: 3;
+  max-width: 431px;
+}
+
+.battery__info{
+    display: flex;
+    justify-content: center;
+    padding-top: 25px;
+}
+
+.hours{
+    color: #9E77ED;
+}
+
+.battery__info-power{
+    padding: 15px;
+}
+
+.battery__info-loads{
+    padding: 15px;
+}
+
+.battery__text-large{
+font-family: Unbounded;
+font-weight: 700;
+font-size: 24px;
+padding-bottom: 18px;
+}
+
+.battery__text-small{
+padding-bottom: 73px;
+}
+
+.Wrist__Based-info{
+    
+}
+
+.Wrist__Based{
+    background-color: #F5F3EF;
+    margin: 80px 50px 40px 50px;;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.alerts{
+    color: #9E77ED;
+}
+
+.Wrist__Based-text-large{
+    padding:83px 0 0 0;
+    font-family: Unbounded;
+    font-weight: 600;
+    font-size: 48px;
+}
+
